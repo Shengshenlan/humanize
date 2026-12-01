@@ -1,0 +1,52 @@
+docs/user/web.md
+  h_a94fe95898998b 168,172-176
+protocol/web/web.md
+  h_a94fe95898998b 181-183,189-202
+src/hmz/web/static/app.js
+  h_a94fe95898998b 17,440-441
+src/hmz/web/static/chat.css
+  h_a94fe95898998b 167-188,278-294,367-374
+src/hmz/web/static/faces/frame.html
+  h_a94fe95898998b 15
+src/hmz/web/static/index.html
+  h_a94fe95898998b 5
+src/hmz/web/static/layers.js
+  h_a94fe95898998b 67-77,82-83,305,309,314,316,340-342,350-351
+src/hmz/web/static/new.css
+  h_a94fe95898998b 200,442-458
+src/hmz/web/static/search.css
+  h_a94fe95898998b 329-338,398-408,411-412,440-490
+src/hmz/web/static/shell.js
+  h_a94fe95898998b 9,286-288,294,302-303
+src/hmz/web/static/sidebar-list.css
+  h_a94fe95898998b 9,319,321-324,326
+src/hmz/web/static/sidebar-nav.css
+  h_a94fe95898998b 11-12,61,141-155
+src/hmz/web/static/style.css
+  h_a94fe95898998b 188-197,361-362,1311-1312,1317,1503,1522-1523,3343-3351,3987,5233-5236,5651-5652,5666-5669,5688,5690-5691,5697-5700,5703,5709-5726,5741-5762,5772,5777,5806,5826-6013,6015-6088,6092-6093,6096,6128-6129,6133,6136,6138,6521,6534,6540-6541,6686-6687,6691,6695
+src/hmz/web/static/viewport.js
+  h_a94fe95898998b 1-91
+src/hmz/web/static/views/envs/changes.css
+  h_a94fe95898998b 630-632,647
+src/hmz/web/static/views/envs/files.css
+  h_a94fe95898998b 511-513,530
+src/hmz/web/static/views/envs/frame.css
+  h_a94fe95898998b 643-644
+tests/integration/test_web_site.py
+  h_a94fe95898998b 224-229
+tests/system/web/test_web_phone.py
+  h_a94fe95898998b 1-580
+tests/unit/web/js/viewport.test.mjs
+  h_a94fe95898998b 1-125
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b04c7c3cb85c6f375902988aa7e643d720835c5f",
+  "prompts": {},
+  "humans": {
+    "h_a94fe95898998b": {
+      "author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  }
+}
