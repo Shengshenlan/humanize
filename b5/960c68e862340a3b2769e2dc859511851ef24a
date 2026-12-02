@@ -1,0 +1,25 @@
+docs/user/web.md
+  s_a761e834f7c3cc::t_1258920f7a3a1d 173
+protocol/web/web.md
+  s_a761e834f7c3cc::t_9b5ff3884ca836 194-195
+src/hmz/web/static/new.css
+  s_a761e834f7c3cc::t_7d2616d38735ff 459-488
+src/hmz/web/static/style.css
+  s_a761e834f7c3cc::t_56182598a27084 5691-5694,6047-6048,6052-6061,8036-8065
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "b5960c68e862340a3b2769e2dc859511851ef24a",
+  "prompts": {},
+  "sessions": {
+    "s_a761e834f7c3cc": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a234a3-9785-7364-b476-87a195e224dc",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  }
+}
