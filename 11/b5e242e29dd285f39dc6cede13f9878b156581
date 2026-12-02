@@ -1,0 +1,16 @@
+src/hmz/web/static/style.css
+  h_a94fe95898998b 3346-3349,3351,3355-3358,5691-5694,6011-6015
+tests/system/web/test_web_phone.py
+  h_a94fe95898998b 34-39,547-579
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "11b5e242e29dd285f39dc6cede13f9878b156581",
+  "prompts": {},
+  "humans": {
+    "h_a94fe95898998b": {
+      "author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  }
+}
