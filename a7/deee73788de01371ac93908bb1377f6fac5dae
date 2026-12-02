@@ -1,0 +1,14 @@
+src/hmz/web/static/style.css
+  h_a94fe95898998b 6085,6504
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "a7deee73788de01371ac93908bb1377f6fac5dae",
+  "prompts": {},
+  "humans": {
+    "h_a94fe95898998b": {
+      "author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  }
+}
