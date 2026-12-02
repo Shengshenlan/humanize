@@ -1,0 +1,23 @@
+src/hmz/web/static/chat-actions.js
+  s_d945dfd2b5fc58::t_6349364f8b6435 66
+src/hmz/web/static/style.css
+  s_d945dfd2b5fc58::t_549e1a3fa6793c 3354-3361,3766-3767,3794,5702,6011-6015,6030,6060-6061
+src/hmz/web/static/views/settings/daemons.js
+  s_d945dfd2b5fc58::t_806077b4ea12a4 378
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "495d68b632ae5aa7bd23d10fa3eded3560105cc9",
+  "prompts": {},
+  "sessions": {
+    "s_d945dfd2b5fc58": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2356e-8b49-74ed-b17c-c4821c685382",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  }
+}
