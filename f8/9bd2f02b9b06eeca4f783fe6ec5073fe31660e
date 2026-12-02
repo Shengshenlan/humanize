@@ -1,0 +1,83 @@
+src/hmz/web/static/viewport.js
+  h_a94fe95898998b 1-91
+tests/system/web/test_web_phone.py
+  h_a94fe95898998b 1-728
+src/hmz/web/static/faces/frame.html
+  h_a94fe95898998b 15
+src/hmz/web/static/search.css
+  h_a94fe95898998b 329-338,397-408,411-422,450-504
+src/hmz/web/static/views/settings/daemons.js
+  s_d945dfd2b5fc58::t_806077b4ea12a4 378
+src/hmz/web/static/sidebar-list.css
+  h_a94fe95898998b 9,319,321-324,326
+src/hmz/web/static/index.html
+  h_a94fe95898998b 5
+docs/user/web.md
+  h_a94fe95898998b 171,175,177-179
+  s_a761e834f7c3cc::t_1258920f7a3a1d 176
+src/hmz/web/static/new.css
+  h_a94fe95898998b 200,442-454
+  s_a761e834f7c3cc::t_7d2616d38735ff 455-484
+src/hmz/web/static/theme.js
+  h_a94fe95898998b 31
+src/hmz/web/static/chat.css
+  h_a94fe95898998b 167-188,278-294,367-374
+src/hmz/web/static/chat-actions.js
+  s_d945dfd2b5fc58::t_6349364f8b6435 66
+src/hmz/web/static/graph.js
+  h_a94fe95898998b 184-188,237
+src/hmz/web/static/app.js
+  h_a94fe95898998b 17,441-442
+tests/integration/test_web_site.py
+  h_a94fe95898998b 224-229
+src/hmz/web/static/shell.js
+  h_a94fe95898998b 9,286-288,294,302-303
+src/hmz/web/static/views/envs/changes.css
+  h_a94fe95898998b 630-632,647
+src/hmz/web/static/style.css
+  s_d945dfd2b5fc58::t_549e1a3fa6793c 3354-3361,3766-3767,3794,5702,6011-6015,6030,6060-6061
+  h_a94fe95898998b 188-197,361-362,1311-1312,1317,1503,1522-1523,3343-3353,3362-3367,4003,5249-5252,5667-5668,5682-5685,5703-5705,5712,5714-5715,5721-5724,5727,5733-5750,5765-5786,5796,5801,5830,5850-6010,6016-6029,6031-6046,6048-6058,6062-6064,6075-6133,6137-6138,6141,6173-6174,6178,6181,6183,6549,6566,6579,6585-6586,6731-6732,6736,6740
+  s_a761e834f7c3cc::t_56182598a27084 5698-5701,6059,6065-6074,8049-8078
+src/hmz/web/static/sidebar-nav.css
+  h_a94fe95898998b 11-12,61,141-155
+src/hmz/web/static/layers.js
+  h_a94fe95898998b 67-77,82-83,305,309,314,316,340-342,350-351
+src/hmz/web/static/views/envs/files.css
+  h_a94fe95898998b 511-513,530
+tests/unit/web/js/viewport.test.mjs
+  h_a94fe95898998b 1-125
+src/hmz/web/static/views/envs/frame.css
+  h_a94fe95898998b 643-644
+protocol/web/web.md
+  h_a94fe95898998b 186-188,194-198,201-208
+  s_a761e834f7c3cc::t_9b5ff3884ca836 199-200
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "f89bd2f02b9b06eeca4f783fe6ec5073fe31660e",
+  "prompts": {},
+  "humans": {
+    "h_a94fe95898998b": {
+      "author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  },
+  "sessions": {
+    "s_a761e834f7c3cc": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a234a3-9785-7364-b476-87a195e224dc",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "Lan Zhu <zhulan@changtianyun.com>"
+    },
+    "s_d945dfd2b5fc58": {
+      "agent_id": {
+        "tool": "pi",
+        "id": "01a2356e-8b49-74ed-b17c-c4821c685382",
+        "model": "deepseek-v4.1-flash"
+      },
+      "human_author": "Lan Zhu <zhulan@changtianyun.com>"
+    }
+  }
+}
